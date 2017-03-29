@@ -1,5 +1,3 @@
-# Tools for Write-Ups
-
 This repository supplies many of the tools used in the generation and maintenance of the CTF write-ups repositories.
 
 ### CTF Generation
