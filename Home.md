@@ -6,7 +6,7 @@ This repository supplies many of the tools used in the generation and maintenanc
 
 The `ctfgen` tool, (short for CTF Generator), assists contributors in generating full CTF directories for integration into the write-ups repositories.
 
-[Usage](example.com)
+[Usage](CTF-Generation)
 
 ### Scoreboard Fetching
 
@@ -14,7 +14,7 @@ The `ctfgen` tool, (short for CTF Generator), assists contributors in generating
 
 The `getscores` tool automates the task of downloading and formatting CTF final scoreboard results from CTFtime scoreboards in order to attach local versions of the scoreboards with each CTF in the write-ups repositories.
 
-[Usage](example.com)
+[Usage](CTF-Scoreboard-Fetching)
 
 ### Readme Checking
 
@@ -22,4 +22,4 @@ The `getscores` tool automates the task of downloading and formatting CTF final 
 
 The `checkreadme` tool scans README.md files in a given CTF directory to correct errors in the write-ups file formating.
 
-[Usage](example.com)
+[Usage](Readme-Checking)
